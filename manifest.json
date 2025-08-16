@@ -1,0 +1,25 @@
+{
+    "name": "Domy - Portfolio",
+    "short_name": "Domy Portfolio",
+    "description": "Professional portfolio website of Domy - Full Stack Developer",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#4f46e5",
+    "theme_color": "#4f46e5",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "https://via.placeholder.com/192x192/4f46e5/ffffff?text=D",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "https://via.placeholder.com/512x512/4f46e5/ffffff?text=D",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "categories": ["portfolio", "developer", "business"],
+    "lang": "en",
+    "dir": "ltr"
+}
